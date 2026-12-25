@@ -1,2 +1,13 @@
-# privacy-policies
-Andre Powroznik · Politiques de confidentialité des applications · App privacy policies
+# Politiques de confidentialité des applications
+
+[Répertoire](https://powro79.github.io/privacy-policies/) · Andre Powroznik
+
+- [Le Jardin de Lydia](https://powro79.github.io/privacy-policies/le-jardin-de-lydia/) · FR, EN, NL, DE
+
+## Ajouter une application
+
+1. Créer un dossier au nom stable, en minuscules avec des tirets, et y placer une page `index.html` autonome. Indiquer l’application, l’éditeur, le contact, la date d’effet et les pratiques propres au produit.
+2. Ajouter un lien dans l’index du site et dans cette liste. Utiliser des ancres pour les langues et une adresse permanente par application.
+3. Vérifier les liens publics depuis un navigateur sans connexion à GitHub. Conserver les anciennes adresses utilisées par les boutiques.
+
+Ce dépôt public accueille uniquement les notices et leurs visuels. Conserver les sources des jeux, les paquets, les documents internes et les clés de signature ailleurs.
