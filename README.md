@@ -3,7 +3,7 @@
 [Répertoire](https://powro79.github.io/privacy-policies/) · Andre Powroznik
 
 - [Le Jardin de Lydia](https://powro79.github.io/privacy-policies/le-jardin-de-lydia/) · FR, EN, NL, DE
-- [Parachute Panic](https://powro79.github.io/privacy-policies/parachute-panic/) · EN, FR, NL, DE
+- [Parachute Panic Arcade](https://powro79.github.io/privacy-policies/parachute-panic/) · EN, FR, NL, DE
 
 ## Ajouter une application
 
