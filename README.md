@@ -5,7 +5,7 @@
 - [Le Jardin de Lydia](https://powro79.github.io/privacy-policies/le-jardin-de-lydia/) · FR, EN, NL, DE
 - [Parachute Panic Arcade](https://powro79.github.io/privacy-policies/parachute-panic/) · EN, FR, NL, DE
 - [0xEdit](https://powro79.github.io/privacy-policies/0xedit/) · EN, FR, NL, DE
-- [u8Edit](https://powro79.github.io/privacy-policies/u8edit/) · EN, FR, NL, DE
+- [u8Edit](https://powro79.github.io/privacy-policies/u8edit/) · 53 localisations · version 1.7.0 · 1er janvier 2027
 - [Center - Window Manager](https://powro79.github.io/privacy-policies/center/) · EN, FR, NL, DE
 
 ## Ajouter une application
